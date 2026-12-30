@@ -22,7 +22,7 @@ const Footer = () => {
             <div className="footer-socials">
               <a href="https://github.com/rupesh-bhalerao" target="_blank" rel="noreferrer"><FaGithub /></a>
               <a href="https://www.linkedin.com/in/rupesh-bhalerao" target="_blank" rel="noreferrer"><FaLinkedin /></a>
-              <a href="https://www.instagram.com/ravi_29_70/" target="_blank" rel="noreferrer"><FaInstagram /></a>
+              <a href="https://www.instagram.com/_rupeshh_01/" target="_blank" rel="noreferrer"><FaInstagram /></a>
               <a href="https://twitter.com/ravindra_gaikwad" target="_blank" rel="noreferrer"><FaTwitter /></a>
             </div>
           </div>
